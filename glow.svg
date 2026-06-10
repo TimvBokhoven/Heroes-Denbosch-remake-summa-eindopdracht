@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="955px" height="960px" viewBox="0 0 955 960" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Rectangle</title>
+    <defs>
+        <radialGradient cx="-0.529028575%" cy="0%" fx="-0.529028575%" fy="0%" r="100%" id="radialGradient-1">
+            <stop stop-color="#CB0A35" offset="0%"></stop>
+            <stop stop-color="#E71865" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+    </defs>
+    <g id="Website-v2" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Homepage-2021" fill="url(#radialGradient-1)">
+            <rect id="Rectangle" x="0" y="0" width="960" height="960"></rect>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Heroes den Bosch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="relative flex justify-center min-h-screen w-full bg-[#2A317C] overflow-hidden">
+    
+    <div class="h-[60vw] w-[60vw] absolute -ml-20 -mt-10 top-0 left-0 pointer-events-none z-[40]">
+        <div class="absolute inset-0 bg-gradient-to-br from-[#E3002F]/60 via-[#E3002F]/20 to-transparent blur-[120px] rounded-full"></div>
+        <img src="/glow.svg" class="w-full h-full object-contain absolute opacity-80" onerror="this.style.display='none'" />
+    </div>
+
+    <div class="absolute flex flex-col gap-3 items-end top-0 right-0 z-[50] text-white font-bold text-4xl leading-none p-4">
+        <div class="relative group inline-block">
+            <button 
+                onclick="window.location.href='/'"
+                class="bg-white w-[40px] h-[40px] flex flex-col items-center justify-center gap-1 cursor-pointer transition-transform duration-200 hover:scale-105 active:scale-95 shadow-md"
+            >
+                <div class="bg-[#2A317C] w-[24px] h-[4px]"></div>
+                <div class="bg-[#2A317C] w-[24px] h-[4px]"></div>
+                <div class="bg-[#2A317C] w-[24px] h-[4px]"></div>
+            </button>
+            <div class="absolute right-[120%] top-1/2 -translate-y-1/2 px-3 py-2 bg-[#CB0A35] text-white text-xs font-bold whitespace-nowrap rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none uppercase">
+                Terug naar home
+                <div class="absolute top-1/2 -right-1 -translate-y-1/2 w-2 h-2 bg-[#CB0A35] rotate-45"></div>
+            </div>
+        </div>
+        
+        <div class="bg-[#CB0A35] text-xs px-4 py-3 flex items-center gap-2 cursor-pointer hover:scale-110 duration-200 transition-all">
+            TICKETS EN WEDSTRIJDSPACKS 
+            <img src="/ticket.svg" class="w-4 h-4">
+        </div>
+        <div class="bg-[#CB0A35] text-xs px-4 py-3 flex items-center gap-2 cursor-pointer hover:scale-110 duration-200 transition-all">
+            AANMELDEN SFEERVAK
+            <img src="/public.svg" class="w-4 h-4">
+        </div>
+        <div class="bg-[#CB0A35] text-xs px-4 py-3 flex items-center gap-2 cursor-pointer hover:scale-110 duration-200 transition-all">
+            WEBSHOP
+            <img src="/shop.svg" class="w-4 h-4">
+        </div>
+
+        <a href="https://nl.linkedin.com/company/heroes-den-bosch" class="hover:scale-110 duration-200 transition-all cursor-pointer"><img src="/Linkedin.svg" /></a>
+        <a href="http://twitter.com/HeroesDenBosch" class="hover:scale-110 duration-200 transition-all cursor-pointer"><img src="/twitter-update.svg" /></a>
+        <a href="http://facebook.com/HeroesDenBosch" class="hover:scale-110 duration-200 transition-all cursor-pointer"><img src="/facebook.svg" /></a>
+        <a href="https://www.instagram.com/HeroesDenBosch" class="hover:scale-110 duration-200 transition-all cursor-pointer"><img src="/insta.svg" /></a>
+        <a href="https://www.tiktok.com/@heroesdenbosch" class="hover:scale-110 duration-200 transition-all cursor-pointer"><img src="/tiktok.svg" /></a>
+        <a href="https://www.youtube.com/heroesdenbosch" class="hover:scale-110 duration-200 transition-all cursor-pointer"><img src="/youtube.svg" /></a>
+    </div>
+
+    <header class="absolute top-4 left-4 z-[50]">
+        <img src="/logo.svg" alt="Heroes Den Bosch" class="w-24 md:w-28 object-contain" onerror="this.outerHTML='<div class=\'text-white font-bold text-4xl leading-none\'>HEROES<br><span class=\'text-sm font-normal tracking-widest\'>DEN BOSCH</span></div>'" />
+    </header>
+
+    <div class="relative w-full max-w-4xl mx-auto flex flex-col items-center justify-center min-h-screen px-4 z-10">
+        
+        <div class="absolute inset-0 flex justify-center items-center pointer-events-none opacity-20 z-0">
+             <object data="/bigahh.svg" type="image/svg+xml" class="w-full h-auto max-w-2xl"></object>
+        </div>
+
+        <div id="form-card" class="relative z-10 w-full max-w-md bg-white/5 backdrop-blur-xl border border-white/10 p-8 shadow-2xl opacity-0">
+            <h2 class="text-white text-3xl font-bold mb-1 uppercase tracking-tighter italic">Contact Us</h2>
+            <div class="h-1 w-12 bg-[#CB0A35] mb-6"></div>
+
+            <form class="flex flex-col gap-4">
+                <div class="flex flex-col gap-1">
+                    <label class="text-white text-[10px] font-bold uppercase tracking-widest">Naam</label>
+                    <input type="text" class="bg-white/10 border border-white/20 text-white p-3 focus:border-[#CB0A35] outline-none transition-all placeholder:text-white/20" placeholder="Jouw Naam">
+                </div>
+
+                <div class="flex flex-col gap-1">
+                    <label class="text-white text-[10px] font-bold uppercase tracking-widest">E-mail</label>
+                    <input type="email" class="bg-white/10 border border-white/20 text-white p-3 focus:border-[#CB0A35] outline-none transition-all placeholder:text-white/20" placeholder="email@adres.nl">
+                </div>
+
+                <div class="flex flex-col gap-1">
+                    <label class="text-white text-[10px] font-bold uppercase tracking-widest">Bericht</label>
+                    <textarea rows="3" class="bg-white/10 border border-white/20 text-white p-3 focus:border-[#CB0A35] outline-none transition-all placeholder:text-white/20 resize-none" placeholder="Typ hier..."></textarea>
+                </div>
+
+                <button type="submit" class="bg-[#CB0A35] text-white font-bold py-3 mt-2 hover:bg-[#E3002F] hover:scale-[1.02] transition-all active:scale-95 uppercase tracking-widest text-xs">
+                    Verstuur
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        window.onload = () => {
+            if (window.gsap) {
+                // Smooth fade/slide up for the form card
+                gsap.to("#form-card", {
+                    opacity: 1,
+                    y: 0,
+                    startAt: { y: 50 },
+                    duration: 1,
+                    ease: "power3.out",
+                    delay: 0.3
+                });
+            }
+        };
+    </script>
+
+</body>
+</html>
